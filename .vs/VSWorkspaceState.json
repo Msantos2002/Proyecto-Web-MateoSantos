@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\.venv-1",
+    "\\app",
+    "\\app\\models",
+    "\\app\\models\\controllers",
+    "\\app\\models\\controllers\\__pycache__",
+    "\\app\\views",
+    "\\app\\views\\__pycache__"
+  ],
+  "SelectedNode": "\\app\\views\\__pycache__",
+  "PreviewInSolutionExplorer": false
+}
